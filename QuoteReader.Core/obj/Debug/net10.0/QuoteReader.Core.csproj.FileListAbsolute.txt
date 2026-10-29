@@ -1,0 +1,12 @@
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\bin\Debug\net10.0\QuoteReader.Core.deps.json
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\bin\Debug\net10.0\QuoteReader.Core.dll
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\bin\Debug\net10.0\QuoteReader.Core.pdb
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\obj\Debug\net10.0\QuoteReader.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\obj\Debug\net10.0\QuoteReader.Core.AssemblyInfoInputs.cache
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\obj\Debug\net10.0\QuoteReader.Core.AssemblyInfo.cs
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\obj\Debug\net10.0\QuoteReader.Core.csproj.CoreCompileInputs.cache
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\obj\Debug\net10.0\QuoteReader.Core.sourcelink.json
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\obj\Debug\net10.0\QuoteReader.Core.dll
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\obj\Debug\net10.0\refint\QuoteReader.Core.dll
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\obj\Debug\net10.0\QuoteReader.Core.pdb
+C:\Users\jloga\Indie Projects\Window Craft XML Reader\Windows-XML-Reader\QuoteReader.Core\obj\Debug\net10.0\ref\QuoteReader.Core.dll

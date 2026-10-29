@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="QuoteReader.App/QuoteReader.App.csproj" />
+  <Project Path="QuoteReader.Core/QuoteReader.Core.csproj" />
+  <Project Path="QuoteReader.Tester/QuoteReader.Tester.csproj" />
+</Solution>
